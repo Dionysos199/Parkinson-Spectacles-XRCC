@@ -3385,7 +3385,7 @@
     - fe6f71b5-cd9b-4773-8520-458b9ecd50cd: e3d75b0c-b9b8-4e75-7b7b-b211c47f1bdd
     - fef6c31f-a902-46f3-8ea1-35b053718507: 2f339240-32b3-40da-6ce3-091fe74ce0ba
   Name: Hand Joints Gesture
-  Enabled: false
+  Enabled: true
   Layers: 1048576
   LocalTransform: !<TransformEntity>
     Position: {x: 0.000000, y: 0.000000, z: -40.000000}

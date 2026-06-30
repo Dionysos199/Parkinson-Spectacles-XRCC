@@ -1,7 +1,7 @@
 CollapsedEntities:
   type: stringset
   value:
-    size: 1162
+    size: 1182
     values:
       - ""
       - 3D Text Styles.json
@@ -122,19 +122,34 @@ CollapsedEntities:
       - Echopark.hdr/Diffuse
       - Echopark.hdr/Specular
       - Hand Joints Gesture.json
-      - Hand Joints Gesture.lspkg
       - Hand Joints Gesture.lspkg/Hand Joints Gesture__PUT_IN_ORTHO_CAM.prefab
-      - Hand Joints Gesture.lspkg/Scripts
       - Hand Joints Gesture.lspkg/Scripts/Behavior.json
       - Hand Joints Gesture.lspkg/Scripts/Behavior.lsc
       - Hand Joints Gesture.lspkg/Scripts/Behavior.svg
       - Hand Joints Gesture.lspkg/Scripts/HandGesturesController.js
-      - Hand Joints Gesture.lspkg/Scripts/HandGesturesController.json
       - Hand Joints Gesture.lspkg/Scripts/HandTrackingController.js
       - Hand Joints Gesture.lspkg/Scripts/HandTrackingController.json
       - Hand Joints Gesture.lspkg/Scripts/HandTrigger.js
       - Hand Joints Gesture.lspkg/Scripts/HandTrigger.json
       - Hand Joints Gesture.lspkg/package.native
+      - Hand Tracking Controller.json
+      - Hand Tracking Controller.lspkg
+      - Hand Tracking Controller.lspkg/Hand Tracking Controller__PUT_IN_ORTHO_CAM.prefab
+      - Hand Tracking Controller.lspkg/Materials
+      - Hand Tracking Controller.lspkg/Materials/SpritePreset.lsmat.mat
+      - Hand Tracking Controller.lspkg/Scripts
+      - Hand Tracking Controller.lspkg/Scripts/HandTrackingController.js
+      - Hand Tracking Controller.lspkg/Scripts/HandTrackingController.json
+      - Hand Tracking Controller.lspkg/Shaders
+      - Hand Tracking Controller.lspkg/Shaders/SpritePreset1.lsmat.ss_graph
+      - Hand Tracking Controller.lspkg/Textures
+      - Hand Tracking Controller.lspkg/Textures/Image.png
+      - Hand Tracking Controller.lspkg/Textures/frog_animation
+      - Hand Tracking Controller.lspkg/Textures/frog_animation/frog_animation.t3d
+      - Hand Tracking Controller.lspkg/Textures/frog_animation/frog_animation.t3d/atlas_0.png
+      - Hand Tracking Controller.lspkg/Textures/frog_animation/frog_animation.t3d/frog_animation
+      - Hand Tracking Controller.lspkg/package.native
+      - HandJointDataCollector.js
       - HandJointDataCollector.json
       - InteractableHelper.json
       - InteractableHelper.lspkg
@@ -219,6 +234,7 @@ CollapsedEntities:
       - InteractableHelper.lspkg/package.native
       - InteractableHelper.lspkg/package_dependencies.json
       - InteractableHelper.svg
+      - Internet Module.internetModule
       - LSTween.json
       - LSTween.lspkg
       - LSTween.lspkg/Example__PLACE_IN_SCENE.prefab
@@ -263,6 +279,8 @@ CollapsedEntities:
       - LSTween.lspkg/package_dependencies.json
       - LSTween.svg
       - Render Target.renderTarget
+      - ResultsDisplay.js
+      - ResultsDisplay.json
       - Scene.scene
       - SnapDecorators.json
       - SnapDecorators.lspkg
@@ -1075,7 +1093,9 @@ CollapsedEntities:
       - SpectaclesUIKit.svg
       - Timer.js
       - Timer.json
+      - Toggle.json
       - Toggle.lsc
+      - Toggle.svg
       - "User Interface Helper [OLD]"
       - "User Interface Helper [OLD]/.hidden"
       - "User Interface Helper [OLD]/.hidden/Asset.Material.mat"

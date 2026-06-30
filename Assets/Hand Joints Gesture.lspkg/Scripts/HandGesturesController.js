@@ -32,7 +32,7 @@ var HandGesturesLibrary = {};
 
 HandGesturesLibrary.THREE_FINGERS = {"IndexProximal":"3.079","IndexIntermediate":"0.080","IndexDistal":"0.096","MiddleProximal":"-3.132","MiddleIntermediate":"0.033","MiddleDistal":"-0.043","RingProximal":"3.129","RingIntermediate":"0.080","RingDistal":"-0.112","PinkyProximal":"0.301","PinkyIntermediate":"-0.133","PinkyDistal":"-3.083"};
 HandGesturesLibrary.FOUR_FINGERS = {"ThumbProximal":"2.016","ThumbIntermediate":"0.465","ThumbDistal":"1.506","IndexProximal":"3.054","IndexIntermediate":"0.056","IndexDistal":"0.168","MiddleProximal":"3.109","MiddleIntermediate":"0.084","MiddleDistal":"0.024","RingProximal":"-2.879","RingIntermediate":"-0.153","RingDistal":"-0.163","PinkyProximal":"-3.018","PinkyIntermediate":"-0.233","PinkyDistal":"-0.096"};
-HandGesturesLibrary.TAP_FINGERS = {"ThumbProximal":"2.940","ThumbIntermediate":"0.267","ThumbDistal":"0.425","IndexProximal":"2.285","IndexIntermediate":"-0.283","IndexDistal":"0.839","MiddleProximal":"3.041","MiddleIntermediate":"-0.292","MiddleDistal":"0.242","RingProximal":"2.820","RingIntermediate":"-0.029","RingDistal":"0.413","PinkyProximal":"2.982","PinkyIntermediate":"0.011","PinkyDistal":"0.196"}
+HandGesturesLibrary.TAP_FINGERS = {"ThumbProximal":"-3.107","ThumbIntermediate":"-0.088","ThumbDistal":"-0.009","IndexProximal":"-2.094","IndexIntermediate":"0.185","IndexDistal":"-0.870","MiddleProximal":"-2.544","MiddleIntermediate":"-0.015","MiddleDistal":"-0.300","RingProximal":"-2.533","RingIntermediate":"0.027","RingDistal":"-0.452","PinkyProximal":"-2.195","PinkyIntermediate":"-0.350","PinkyDistal":"-0.342"}
 //----do not edit below this line----
 
 //create bones from TrackingPoints
