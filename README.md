@@ -1,10 +1,8 @@
 # Parkinson Spectacles
 
-**A finger-tapping test for Parkinson's, seen through AR glasses.** Team prototype from the XRCC Berlin 2026 hackathon, with Snap Spectacles.
+**An experiment: can Snap Spectacles run a finger-tapping test for Parkinson's?** Team prototype from the XRCC Berlin 2026 hackathon.
 
-In a finger-tapping test, a patient taps thumb and index finger together while a clinician watches and rates the movement. The rating depends on the eye of the person watching. This prototype asks whether AR glasses could record the same movement while the hands stay free, and give the clinician a second opinion.
-
-The team included two people who work at a Parkinson's assessment centre. The idea came from their daily practice.
+In this test, a patient taps thumb and index finger together and a clinician rates the movement. The idea came from two teammates who work at a Parkinson's assessment centre. A model that rates the movement from video already existed. We tried to feed it with the hand tracking of AR glasses instead.
 
 > Hackathon prototype. It is not a medical device and must not be used for diagnosis.
 
@@ -20,16 +18,13 @@ Record 21 hand joints for 20 s   ->   POST /analyze_keypoints
 Show severity and values         <-   Score from 0 to 3
 ```
 
-## Interaction
-
-- **No buttons.** You start the recording by holding a hand gesture. The same hand that is tested also controls the test.
-- **A short grace period.** Hand tracking drops out for a moment now and then. The timer waits a third of a second before it cancels, so a flicker doesn't send you back to the start.
-- **Clear states.** A red hand means not ready, a green hand means the gesture is recognised.
-- **A result you can read at a glance.** One word and one colour, from green for normal to red for moderate or severe. The detailed values stand below it.
-
 ## My part
 
-I built the glasses side in Lens Studio: hand tracking, gesture start, recording, sending the data and showing the result. I also found the existing assessment model that the prototype uses.
+I found the existing model and built the glasses side. It was my first project in Lens Studio, built fast and with AI coding tools. Most of the work was making parts fit that were not made for each other:
+
+- **Different hands.** Spectacles tracks joints in 3D space, while the model expects 2D points from video. The data is rescaled and flattened before it is sent.
+- **Different lengths.** Short recordings are stretched to 200 frames before the model sees them.
+- **Tracking dropouts.** The start gesture survives short gaps, so a flicker doesn't cancel it.
 
 | Path | Content |
 |---|---|
